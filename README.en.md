@@ -2,6 +2,7 @@
 
 English · [中文](README.md)
 
+[![CI](https://github.com/xy96713-jpg/gaotai/actions/workflows/ci.yml/badge.svg)](https://github.com/xy96713-jpg/gaotai/actions/workflows/ci.yml)
 ![License](https://img.shields.io/badge/license-MIT-black)
 ![Local First](https://img.shields.io/badge/local--first-yes-0f766e)
 ![API](https://img.shields.io/badge/API-OpenAI--compatible-2563eb)
@@ -112,6 +113,12 @@ tools/                     # local server, writing tools, verification scripts
 tests/                     # regression tests
 .env.local.example         # API config template
 ```
+
+## Contributing & Maintenance
+
+- Contribution guide and local verification checks: [CONTRIBUTING.md](CONTRIBUTING.md)
+- Local-first security model and vulnerability reporting: [SECURITY.md](SECURITY.md)
+- Release history: [CHANGELOG.md](CHANGELOG.md)
 
 ## License
 

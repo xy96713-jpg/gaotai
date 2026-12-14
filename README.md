@@ -2,6 +2,7 @@
 
 [English](README.en.md) · 中文
 
+[![CI](https://github.com/xy96713-jpg/gaotai/actions/workflows/ci.yml/badge.svg)](https://github.com/xy96713-jpg/gaotai/actions/workflows/ci.yml)
 ![License](https://img.shields.io/badge/license-MIT-black)
 ![Local First](https://img.shields.io/badge/local--first-yes-0f766e)
 ![API](https://img.shields.io/badge/API-OpenAI--compatible-2563eb)
@@ -112,6 +113,12 @@ tools/                     # 本地服务、写作工具、验证脚本
 tests/                     # 回归测试
 .env.local.example         # API 配置模板
 ```
+
+## 参与贡献与维护
+
+- 贡献指南与本地验证命令见 [CONTRIBUTING.md](CONTRIBUTING.md)
+- 安全策略与漏洞反馈方式见 [SECURITY.md](SECURITY.md)
+- 版本变更记录见 [CHANGELOG.md](CHANGELOG.md)
 
 ## License
 
