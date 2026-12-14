@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install Python dependencies
+        run: |
+          python3 -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Syntax check Python and JavaScript
+        run: |
+          python3 -m py_compile tools/inline_editor_server.py tools/youtube_video_notes.py tools/workbench_ops.py
+          node --check inline_editor_v2/app.js
+          node --check video_analysis_v1/app.js
+
+      - name: Run unit and acceptance verification suite
+        run: |
+          python3 -m unittest tests.test_youtube_video_notes tests.test_video_analysis_acceptance_matrix tests.test_video_analysis_demo_deck_quality -v
